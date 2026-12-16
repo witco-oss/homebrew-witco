@@ -3,16 +3,16 @@ require_relative "../lib/aws_s3_curl_download_strategy"
 class WitcoCli < Formula
   desc "CLI tool for Witco operations"
   homepage "https://github.com/cincpro/witco-cli"
-  version "0.25.0"
+  version "0.26.0"
 
   on_arm do
-    url "https://mgt-wc-geekbot-cli-releases.s3.us-east-1.amazonaws.com/v0.25.0/witctl-v0.25.0-aarch64-apple-darwin.tar.gz", using: AwsS3CurlDownloadStrategy
-    sha256 "848f3da25c9f9298ec5fe7153bd33136e9d90848f8aa3b12ea9efdff4194f26c"
+    url "https://mgt-wc-geekbot-cli-releases.s3.us-east-1.amazonaws.com/v0.26.0/witctl-v0.26.0-aarch64-apple-darwin.tar.gz", using: AwsS3CurlDownloadStrategy
+    sha256 "6c10aeef41f8b6795a1ff96472fcca824e01d914ee41ab5fa5374c9dab5ba8c7"
   end
 
   on_intel do
-    url "https://mgt-wc-geekbot-cli-releases.s3.us-east-1.amazonaws.com/v0.25.0/witctl-v0.25.0-x86_64-apple-darwin.tar.gz", using: AwsS3CurlDownloadStrategy
-    sha256 "aa5a81174c253d8643809b589c02f89b924eca2eb3bd6678d39f1dbf806268a3"
+    url "https://mgt-wc-geekbot-cli-releases.s3.us-east-1.amazonaws.com/v0.26.0/witctl-v0.26.0-x86_64-apple-darwin.tar.gz", using: AwsS3CurlDownloadStrategy
+    sha256 "9d0e22787d3e9dbe97adeab7ee70c1a0d50b20d7dec1871eece0fb742aaa3eeb"
   end
 
   depends_on "awscli"
